@@ -86,8 +86,7 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
 @keyframes dark-glow{0%,100%{box-shadow:0 0 0 4px #234d35}50%{box-shadow:0 0 0 7px #234d3555}}
 @media(max-width:440px){.header-actions{gap:7px}.theme-toggle,.menu-button{width:40px;height:40px}.brand-text{max-width:145px}}
 
-.background-card .timeline li, .background-card .timeline small { font-size: .875rem; }
-.background-card .timeline li:first-child { opacity: 1; }
+.experience-highlights { margin: 10px 0 0; padding-inline-start: 1.125rem; }
 .card-copy { position: relative; padding: 21px 19px; font-size: 1rem; line-height: 1.45; }
 .card-copy p { margin: 0 0 8px; }
 .card-copy .card-title { font-weight: 600; }
@@ -122,11 +121,15 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
 </section>
 <section class="grid" aria-label="Background and skills">
   <article class="card background-card">
-    <h2 class="label">Internships</h2>
-    <ol class="timeline">
-      <li>Machine Learning Intern<small>Trimbak Infotech · 2023</small></li>
-      <li>Artificial Intelligence &amp; Machine Learning<small>Prutor IITK · Remote · 2021</small></li>
-    </ol>
+    <h2 class="label">Experience</h2>
+    <div class="card-copy">
+      <p class="card-title">Data Science Trainee</p>
+      <p>DUCAT, Noida (UP)<br><time datetime="2025-07">July 2025</time> – <time datetime="2026-03">Mar 2026</time></p>
+      <p>Python, SQL, Streamlit</p>
+      <ul class="experience-highlights">
+        <li>Built and maintained data preprocessing pipelines for datasets with 100K+ rows, turning raw data into actionable insights.</li>
+      </ul>
+    </div>
   </article>
   <article class="card background-card">
     <h2 class="label">Education</h2>
