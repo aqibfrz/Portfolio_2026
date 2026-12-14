@@ -107,8 +107,10 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
 @media (max-width: 390px) {
   .process { grid-column: 1; }
 }
+.certifications { padding: 26px 0 34px; border-top: 1px solid var(--line); }
+.certifications p { margin: 0; line-height: 1.5; }
 </style></head><body><div class="shell">
-<header><a class="brand" href="#home" aria-label="Portfolio home"><svg class="logo" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M16 8c2.4-4 7.6-4 10 0l12 21c2.3 4-.6 8-5 8H9c-4.4 0-7.3-4-5-8L16 8Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><i class="dot"></i><span class="brand-text">Aqib Firoz</span></a><div class="header-actions"><button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode"><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div><nav id="nav" hidden><a href="#home">Home</a><a href="#work">Selected work</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#contact">Get in touch</a></nav></header>
+<header><a class="brand" href="#home" aria-label="Portfolio home"><svg class="logo" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M16 8c2.4-4 7.6-4 10 0l12 21c2.3 4-.6 8-5 8H9c-4.4 0-7.3-4-5-8L16 8Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><i class="dot"></i><span class="brand-text">Aqib Firoz</span></a><div class="header-actions"><button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode"><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div><nav id="nav" hidden><a href="#home">Home</a><a href="#work">Selected work</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Get in touch</a></nav></header>
 <main id="home">
 <section class="hero" aria-label="Introduction">
   <h1><span class="intro-line">Hi, I’m <span class="avatar" aria-hidden="true">AF</span> Aqib Firoz</span>
@@ -185,6 +187,10 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
 <section class="about" id="about">
   <h2>About me</h2>
   <p>I’m a Machine Learning and AI Developer with a focus on Python. My projects range from e-commerce and web applications to AI and facial recognition. I care about making technical projects clear and easy to use.</p>
+</section>
+<section class="certifications" id="certifications" aria-labelledby="certifications-heading">
+  <div class="section-head"><h2 id="certifications-heading">Certifications</h2></div>
+  <p>No certifications listed yet.</p>
 </section>
 <section class="contact" id="contact">
   <div><h2>Get in touch</h2><p>I’m open to freelance work and collaborations.</p></div>
@@ -291,7 +297,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 if ('IntersectionObserver' in window && !motion.matches) {
  const observer = new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})}, {threshold:0.08});
- document.querySelectorAll('.card,.work,.about,.contact').forEach(el=>{el.classList.add('reveal');observer.observe(el)});
+ document.querySelectorAll('.card,.work,.about,.certifications,.contact').forEach(el=>{el.classList.add('reveal');observer.observe(el)});
 }
 document.body.insertAdjacentHTML('afterbegin','<div class="scroll-meter" aria-hidden="true"></div><div class="cursor-light" aria-hidden="true"></div>');
 const meter=document.querySelector('.scroll-meter');let scrollFrame=0;
