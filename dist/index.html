@@ -108,7 +108,14 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
   .process { grid-column: 1; }
 }
 .certifications { padding: 26px 0 34px; border-top: 1px solid var(--line); }
-.certifications p { margin: 0; line-height: 1.5; }
+.certification-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.certification-list li { border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+.certification-list h3 { margin: 0 0 .4rem; font-size: 1.0625rem; line-height: 1.35; }
+.certification-list p { margin: 0; font-size: .9375rem; line-height: 1.5; }
+.credential-link { display: inline-block; margin-top: .7rem; text-decoration-color: var(--orange); text-underline-offset: .2em; }
+@media (max-width: 560px) {
+  .certification-list { grid-template-columns: 1fr; }
+}
 </style></head><body><div class="shell">
 <header><a class="brand" href="#home" aria-label="Portfolio home"><svg class="logo" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M16 8c2.4-4 7.6-4 10 0l12 21c2.3 4-.6 8-5 8H9c-4.4 0-7.3-4-5-8L16 8Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><i class="dot"></i><span class="brand-text">Aqib Firoz</span></a><div class="header-actions"><button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode"><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div><nav id="nav" hidden><a href="#home">Home</a><a href="#work">Selected work</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Get in touch</a></nav></header>
 <main id="home">
@@ -190,7 +197,27 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
 </section>
 <section class="certifications" id="certifications" aria-labelledby="certifications-heading">
   <div class="section-head"><h2 id="certifications-heading">Certifications</h2></div>
-  <p>No certifications listed yet.</p>
+  <ul class="certification-list" role="list">
+    <li>
+      <h3>Agentic AI Certified Foundations Associate</h3>
+      <p>Oracle <span aria-hidden="true">&middot;</span> <time datetime="2026-08">Aug 2026</time></p>
+      <a class="credential-link" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=FF700F194C5E0A1ECF058E0276DC77FD59454A1D38018AFB65E083E64E45E6F4" aria-label="View credential for Agentic AI Certified Foundations Associate">View credential</a>
+    </li>
+    <li>
+      <h3>Young Python Professional</h3>
+      <p>Infosys <span aria-hidden="true">&middot;</span> <time datetime="2024-05">May 2024</time></p>
+      <a class="credential-link" href="https://www.linkedin.com/in/aqib-firoz/overlay/Certifications/1044888300/treasury/?profileId=ACoAADvBQ6kBa4zEn-UEn5omz4mic-4-dUkn6UU" aria-label="View credential for Young Python Professional">View credential</a>
+    </li>
+    <li>
+      <h3>Data Structures and Algorithms</h3>
+      <p>Li-Mat Soft Solutions Pvt Ltd <span aria-hidden="true">&middot;</span> <time datetime="2023-01">Jan 2023</time></p>
+    </li>
+    <li>
+      <h3>Artificial Intelligence and Machine Learning</h3>
+      <p>IIT-K <span aria-hidden="true">&middot;</span> <time datetime="2022-08">Aug 2022</time></p>
+      <a class="credential-link" href="https://www.linkedin.com/in/aqib-firoz/overlay/Certifications/906232376/treasury/?profileId=ACoAADvBQ6kBa4zEn-UEn5omz4mic-4-dUkn6UU" aria-label="View credential for Artificial Intelligence and Machine Learning">View credential</a>
+    </li>
+  </ul>
 </section>
 <section class="contact" id="contact">
   <div><h2>Get in touch</h2><p>I’m open to freelance work and collaborations.</p></div>
