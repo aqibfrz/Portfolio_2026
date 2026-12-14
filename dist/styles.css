@@ -131,15 +131,21 @@ header {
   width: 78px;
   border: 3px solid white;
   border-radius: 25px;
-  display: inline-grid;
-  place-items: center;
-  font-size: 26px;
-  letter-spacing: -1px;
-  background: linear-gradient(135deg, #e2e2dc, #959890);
-  color: white;
+  display: inline-block;
+  overflow: hidden;
+  flex-shrink: 0;
   box-shadow: 0 3px 17px #00000018;
   transform: rotate(-5deg);
   margin: 0 1px;
+}
+.avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform-origin: 50% 10%;
+  transform: scale(1.55);
 }
 .soft {
   color: #c6c5c1;
@@ -661,7 +667,6 @@ dialog p {
     width: 57px;
     height: 57px;
     border-radius: 19px;
-    font-size: 20px;
   }
   .intro-line {
     gap: 8px;
