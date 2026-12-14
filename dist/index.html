@@ -108,12 +108,29 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
   .process { grid-column: 1; }
 }
 .certifications { padding: 26px 0 34px; border-top: 1px solid var(--line); }
-.certification-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
-.certification-list li { border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
-.certification-list h3 { margin: 0 0 .4rem; font-size: 1.0625rem; line-height: 1.35; }
-.certification-list p { margin: 0; font-size: .9375rem; line-height: 1.5; }
-.credential-link { display: inline-block; margin-top: .7rem; text-decoration-color: var(--orange); text-underline-offset: .2em; }
-@media (max-width: 560px) {
+.certification-list { margin: 0; padding: 0; list-style: none; }
+.certification-list > li { display: grid; min-width: 0; }
+.certification-card { display: flex; flex-direction: column; text-decoration: none; }
+.certification-info { flex: 1; flex-direction: column; justify-content: flex-start; gap: .35rem; }
+.certification-info h3 { margin: 0; font-size: 1.0625rem; line-height: 1.35; }
+.certification-info p { margin: 0; font-size: .9375rem; line-height: 1.45; }
+.certification-info .credential-link {
+  margin-top: auto;
+  padding-top: .4rem;
+  font-size: .875rem;
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-underline-offset: .2em;
+}
+.cert-art-oracle { background: #efd1c4; }
+.cert-art-oracle .mini-window { background: #fcf2e9; color: #7a3027; }
+.cert-art-infosys { background: #bfd7e4; }
+.cert-art-infosys .type-art { color: #183c55; }
+.cert-art-li-mat { background: #dbe0cf; }
+.cert-art-li-mat .mini-window { background: #f8f5e7; color: #384632; }
+.cert-art-iit-k { background: #dfd0e7; }
+.cert-art-iit-k .type-art { color: #4e305e; }
+@media (max-width: 420px) {
   .certification-list { grid-template-columns: 1fr; }
 }
 </style></head><body><div class="shell">
@@ -197,25 +214,53 @@ dialog[open]{animation:modal-rise .45s cubic-bezier(.22,1,.36,1)}dialog[open] p{
 </section>
 <section class="certifications" id="certifications" aria-labelledby="certifications-heading">
   <div class="section-head"><h2 id="certifications-heading">Certifications</h2></div>
-  <ul class="certification-list" role="list">
+  <ul class="project-grid certification-list" role="list">
     <li>
-      <h3>Agentic AI Certified Foundations Associate</h3>
-      <p>Oracle <span aria-hidden="true">&middot;</span> <time datetime="2026-08">Aug 2026</time></p>
-      <a class="credential-link" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=FF700F194C5E0A1ECF058E0276DC77FD59454A1D38018AFB65E083E64E45E6F4" aria-label="View credential for Agentic AI Certified Foundations Associate">View credential</a>
+      <a class="project certification-card" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=FF700F194C5E0A1ECF058E0276DC77FD59454A1D38018AFB65E083E64E45E6F4" aria-labelledby="cert-agentic-ai-title cert-agentic-ai-action">
+        <div class="project-art cert-art-oracle" aria-hidden="true">
+          <div class="mini-window"><small>Oracle</small>Agentic<br>AI</div>
+        </div>
+        <div class="project-info certification-info">
+          <h3 id="cert-agentic-ai-title">Agentic AI Certified Foundations Associate</h3>
+          <p>Oracle <span aria-hidden="true">&middot;</span> <time datetime="2026-08">Aug 2026</time></p>
+          <span class="credential-link" id="cert-agentic-ai-action">View credential</span>
+        </div>
+      </a>
     </li>
     <li>
-      <h3>Young Python Professional</h3>
-      <p>Infosys <span aria-hidden="true">&middot;</span> <time datetime="2024-05">May 2024</time></p>
-      <a class="credential-link" href="https://www.linkedin.com/in/aqib-firoz/overlay/Certifications/1044888300/treasury/?profileId=ACoAADvBQ6kBa4zEn-UEn5omz4mic-4-dUkn6UU" aria-label="View credential for Young Python Professional">View credential</a>
+      <a class="project certification-card" href="https://www.linkedin.com/in/aqib-firoz/overlay/Certifications/1044888300/treasury/?profileId=ACoAADvBQ6kBa4zEn-UEn5omz4mic-4-dUkn6UU" aria-labelledby="cert-python-title cert-python-action">
+        <div class="project-art cert-art-infosys" aria-hidden="true">
+          <div class="type-art">Python</div>
+        </div>
+        <div class="project-info certification-info">
+          <h3 id="cert-python-title">Young Python Professional</h3>
+          <p>Infosys <span aria-hidden="true">&middot;</span> <time datetime="2024-05">May 2024</time></p>
+          <span class="credential-link" id="cert-python-action">View credential</span>
+        </div>
+      </a>
     </li>
     <li>
-      <h3>Data Structures and Algorithms</h3>
-      <p>Li-Mat Soft Solutions Pvt Ltd <span aria-hidden="true">&middot;</span> <time datetime="2023-01">Jan 2023</time></p>
+      <div class="project certification-card">
+        <div class="project-art cert-art-li-mat" aria-hidden="true">
+          <div class="mini-window"><small>Li-Mat</small>Data<br>Structures</div>
+        </div>
+        <div class="project-info certification-info">
+          <h3 id="cert-data-structures-title">Data Structures and Algorithms</h3>
+          <p>Li-Mat Soft Solutions Pvt Ltd <span aria-hidden="true">&middot;</span> <time datetime="2023-01">Jan 2023</time></p>
+        </div>
+      </div>
     </li>
     <li>
-      <h3>Artificial Intelligence and Machine Learning</h3>
-      <p>IIT-K <span aria-hidden="true">&middot;</span> <time datetime="2022-08">Aug 2022</time></p>
-      <a class="credential-link" href="https://www.linkedin.com/in/aqib-firoz/overlay/Certifications/906232376/treasury/?profileId=ACoAADvBQ6kBa4zEn-UEn5omz4mic-4-dUkn6UU" aria-label="View credential for Artificial Intelligence and Machine Learning">View credential</a>
+      <a class="project certification-card" href="https://www.linkedin.com/in/aqib-firoz/overlay/Certifications/906232376/treasury/?profileId=ACoAADvBQ6kBa4zEn-UEn5omz4mic-4-dUkn6UU" aria-labelledby="cert-ai-ml-title cert-ai-ml-action">
+        <div class="project-art cert-art-iit-k" aria-hidden="true">
+          <div class="type-art">AI / ML</div>
+        </div>
+        <div class="project-info certification-info">
+          <h3 id="cert-ai-ml-title">Artificial Intelligence and Machine Learning</h3>
+          <p>IIT-K <span aria-hidden="true">&middot;</span> <time datetime="2022-08">Aug 2022</time></p>
+          <span class="credential-link" id="cert-ai-ml-action">View credential</span>
+        </div>
+      </a>
     </li>
   </ul>
 </section>
