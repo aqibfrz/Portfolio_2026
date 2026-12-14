@@ -83,17 +83,17 @@ document.addEventListener("DOMContentLoaded", () => {
         "A Python game built with Pygame using object-oriented programming.",
       repo: "https://github.com/aqibfrz/Ping-Pong-Game",
     },
-    spam: {
-      title: "Email Spam Classifier",
+    "shl-agent": {
+      title: "SHL Assessment Agent",
       description:
-        "A machine learning project that classifies emails as spam or legitimate. It uses scikit-learn and NumPy, with Seaborn and Matplotlib for visualization.",
-      repo: "https://github.com/aqibfrz/Email-spam-classifier",
+        "Enter a job description to find relevant SHL assessments. The agent searches the assessment catalog with FAISS and uses Groq to recommend tests that match the role.",
+      repo: "https://github.com/aqibfrz/SHL_Assisment_Agent",
     },
-    wine: {
-      title: "Wine Quality Detection",
+    insightx: {
+      title: "InsightX",
       description:
-        "A machine learning model that estimates wine quality from chemical measurements such as acidity, sugar, pH, and alcohol content. The analysis uses scikit-learn, NumPy, Seaborn, and Matplotlib.",
-      repo: "https://github.com/aqibfrz/wine_quality_detection",
+        "A desktop app that recognizes registered faces in live webcam feeds and recorded videos. Users can register a face from a photo or webcam, train the recognizer, and view a live headcount.",
+      repo: "https://github.com/aqibfrz/INSIGHT_X",
     },
     gemmify: {
       title: "Gemmify",
